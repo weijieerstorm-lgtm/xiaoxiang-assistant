@@ -2,10 +2,11 @@
 
 Windows 上的单文件桌面工具：一个 exe，双击就用，删掉文件夹就算卸载。配套一个安卓手机版，同一 Wi-Fi 下和电脑配对，互传文件、文字和剪贴板。
 
-**只想先把它装上？[下载 Windows 版](https://xiaoxiangtool.cn/download)** —— 单文件 exe，免安装，免费。安卓版要和电脑版配对着用，所以先装电脑版更顺。
+**只想先把它装上？[下载 Windows 版](https://xiaoxiangtool.cn/download/xiaoxiang-setup-latest.exe)** —— 单文件 exe，免安装，免费，点开就是官网当前最新版。安卓版要和电脑版配对着用，所以先装电脑版更顺。
 
 - 官网：<https://xiaoxiangtool.cn>
 - 下载：<https://xiaoxiangtool.cn/download>
+- 直接下载（最新版 exe）：<https://xiaoxiangtool.cn/download/xiaoxiang-setup-latest.exe>
 - 安卓手机版：<https://xiaoxiangtool.cn/mobile>
 - 更新记录：<https://xiaoxiangtool.cn/updates>
 - 用户手册：<https://xiaoxiangtool.cn/manual>
